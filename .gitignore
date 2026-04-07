@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.venv/
+
+# Gradio
+.gradio/
+
+# ML artifacts
+artifacts/
+*.pkl
+*.joblib
+
+# Data
+data/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
